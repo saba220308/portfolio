@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sabarish S | Personal Portfolio</title>
+
+    <meta name="description"
+          content="Sabarish S - AI and Data Science student, web developer and programmer.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Sabarish<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact" class="contact-btn">Contact Me</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero container" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm <span>Sabarish S</span>
+            </h1>
+
+            <h2>
+                I'm a <span id="typing-text">Web Developer</span>
+            </h2>
+
+            <p class="hero-description">
+                I am a B.Tech Artificial Intelligence and Data Science
+                student passionate about programming, web development,
+                and building innovative technology solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work
+                </a>
+
+                <a href="assets/resume.pdf"
+                   class="btn secondary-btn"
+                   download>
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/saba220308"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/sabarish-sankar-44a7393b/"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="https://leetcode.com/u/saba_2008/"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LeetCode">
+                    <i class="fas fa-code"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <img src="assets/profile.jpg"
+                     alt="Sabarish S profile photo"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                <div class="profile-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+            <div class="floating-tag">
+                <i class="fas fa-code"></i>
+                Developer
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section container" id="about">
+
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+                <h3>AI & Data Science Student</h3>
+
+                <p>
+                    Hello! I am Sabarish S, a second-year B.Tech
+                    Artificial Intelligence and Data Science student
+                    at VSB Engineering College.
+                </p>
+
+                <p>
+                    I am interested in software development,
+                    artificial intelligence, database management,
+                    and solving real-world problems through technology.
+                </p>
+
+                <p>
+                    I enjoy developing practical applications and
+                    continuously improving my technical and
+                    problem-solving skills.
+                </p>
+            </div>
+
+            <div class="about-details">
+
+                <div class="detail-box">
+                    <span>Name</span>
+                    <h4>Sabarish S</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>Degree</span>
+                    <h4>B.Tech AI & DS</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>College</span>
+                    <h4>VSB Engineering College</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>Graduation</span>
+                    <h4>2029</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>CGPA</span>
+                    <h4>8.36</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>Languages</span>
+                    <h4>English, Tamil</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section section-alt" id="skills">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p>WHAT I KNOW</p>
+                <h2>Technical <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                    <p>Web Styling</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Web Interactivity</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Programming</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>C</h3>
+                    <p>Programming</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL</h3>
+                    <p>Database Management</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section container" id="projects">
+
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">AI / Web Development</span>
+
+                    <h3>Smart Attendance System</h3>
+
+                    <p>
+                        A face recognition-based attendance management
+                        system designed to automate student attendance
+                        recording and report generation.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>HTML</span>
+                        <span>SQL</span>
+                    </div>
+
+                    <a href="https://github.com/saba220308"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">Web Development</span>
+
+                    <h3>QuizNova</h3>
+
+                    <p>
+                        An online quiz management application featuring
+                        quiz creation, question management, and
+                        student performance tracking.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                    </div>
+
+                    <a href="https://github.com/saba220308"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">Full Stack Development</span>
+
+                    <h3>InternTrack</h3>
+
+                    <p>
+                        A planned internship tracking platform
+                        designed to organize internship applications,
+                        progress, and opportunities.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Python</span>
+                        <span>SQL</span>
+                    </div>
+
+                    <a href="#contact" class="project-link">
+                        Project Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="section section-alt" id="education">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p>MY ACADEMIC JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <span>2025 - 2029</span>
+                        <h3>B.Tech Artificial Intelligence
+                            and Data Science</h3>
+                        <h4>VSB Engineering College</h4>
+                        <p>CGPA: 8.36</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <span>Higher Secondary Education</span>
+                        <h3>Class XII</h3>
+                        <p>Percentage: 83.34%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <span>Secondary Education</span>
+                        <h3>Class X</h3>
+                        <p>Percentage: 76.8%</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="section container" id="certifications">
+
+        <div class="section-heading">
+            <p>MY LEARNING JOURNEY</p>
+            <h2>Training & <span>Certifications</span></h2>
+        </div>
+
+        <div class="cert-grid">
+
+            <div class="cert-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Web Development Internship</h3>
+                <p>Brainary Spot Technology, Coimbatore</p>
+            </div>
+
+            <div class="cert-card">
+                <i class="fas fa-cloud"></i>
+                <h3>Microsoft Fabric Training</h3>
+                <p>ExcelR</p>
+            </div>
+
+            <div class="cert-card">
+                <i class="fas fa-brain"></i>
+                <h3>Machine Learning Foundation</h3>
+                <p>Microsoft Springboard</p>
+            </div>
+
+            <div class="cert-card">
+                <i class="fas fa-database"></i>
+                <h3>Database System - SQL</h3>
+                <p>Cursa</p>
+            </div>
+
+            <div class="cert-card">
+                <i class="fas fa-certificate"></i>
+                <h3>Pega National Internship Program</h3>
+                <p>Internship Program</p>
+            </div>
+
+            <div class="cert-card">
+                <i class="fas fa-desktop"></i>
+                <h3>Diploma in Computer Applications</h3>
+                <p>DCA</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section section-alt" id="contact">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p>GET IN TOUCH</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h3>Let's Connect!</h3>
+
+                    <p>
+                        Have a project idea or want to collaborate?
+                        Feel free to contact me.
+                    </p>
+
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <span>Add your email address here</span>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/sabarish-sankar-44a7393b/"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn Profile
+                        </a>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/saba220308"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub Profile
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <form id="contact-form" class="contact-form">
+
+                    <input type="text"
+                           id="contact-name"
+                           placeholder="Your Name"
+                           required>
+
+                    <input type="email"
+                           id="contact-email"
+                           placeholder="Your Email"
+                           required>
+
+                    <input type="text"
+                           id="contact-subject"
+                           placeholder="Subject"
+                           required>
+
+                    <textarea id="contact-message"
+                              rows="6"
+                              placeholder="Your Message"
+                              required></textarea>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                Sabarish<span>.</span>
+            </a>
+
+            <p>
+                Designed & Developed by Sabarish S
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 Sabarish S. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
